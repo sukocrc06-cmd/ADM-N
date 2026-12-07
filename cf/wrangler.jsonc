@@ -1,0 +1,18 @@
+{
+  // FinteLig (ADM-N) — finteclub.com.tr/fintelig/ altında yayınlanır.
+  // Ana site (Finteclub reposu) /fintelig isteklerini service binding ile buraya iletir.
+  "name": "adm-n",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // api/*.js dosyalarındaki require('firebase-admin') çağrıları Cloudflare
+  // uyumlu küçük katmana yönlendiriliyor (bkz. cf/firebase-admin.js).
+  "alias": {
+    "firebase-admin": "./cf/firebase-admin.js"
+  },
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS"
+  },
+  "observability": { "enabled": true }
+}
