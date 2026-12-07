@@ -2,8 +2,8 @@
   "name": "finteclub-admin-backend",
   "version": "1.0.0",
   "private": true,
-  "description": "FinTeClub admin paneli için ücretsiz Vercel sunucu fonksiyonu (Firebase hesap silme) bağımlılıkları.",
+  "description": "FinteLig (ADM-N) — Cloudflare Workers üzerinde çalışan sunucu fonksiyonları (api/). firebase-admin yerine cf/firebase-admin.js + jose kullanılır.",
   "dependencies": {
-    "firebase-admin": "^12.6.0"
+    "jose": "^6.1.0"
   }
 }

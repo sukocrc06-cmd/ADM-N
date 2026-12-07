@@ -1,0 +1,25 @@
+# Sunucu kodu ve yapılandırma — dışarıdan erişilemez
+.git
+.gitattributes
+.gitignore
+node_modules
+.wrangler
+api
+cf
+worker.js
+wrangler.jsonc
+package.json
+package-lock.json
+.assetsignore
+vercel.json
+.vercelignore
+
+# Notlar / eski dosyalar
+CLAUDE.md
+PAYLASILAN_SEMA.md
+Claude outputs
+index_backup.html
+index_backup2.html
+
+# Kullanılmayan büyük video (Cloudflare tek dosyada 25 MB sınırı var)
+_Intro (1).mp4
